@@ -1,0 +1,691 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+:root{
+    --black:#000000;
+    --red:#ed1c24;
+    --white:#ffffff;
+    --green:#28a745;
+    --dark-grey:#15171a;
+}
+@font-face {
+    font-family: apercu;
+    src: url(../font/Apercu/Apercu\ regular.otf);
+}
+@font-face {
+    font-family: inter;
+    src: url(./font/inter/Inter_28pt-Regular.ttf);
+}
+@font-face {
+    font-family: futurak;
+    src: url(./font/futurak/futurak.ttf);
+}
+@font-face {
+    font-family: butler;
+    src: url(./font/Butler/Butler_Medium.otf);
+}
+
+
+body{
+    background-color: var(--black);
+    color: var(--white);
+    font-family: inter;
+    
+
+}
+/* nav bar started */
+.logo-image{
+    width: 165px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 10px 0px;
+    flex-wrap: wrap;
+
+}
+.nav-items > a {
+    font-size: 16px;
+    color:var(--white)
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+
+}
+.franchise-btn{
+    border: 1px solid var(--white);
+    width: 140px;
+    height: 40px;
+    background-color: transparent;
+    color: var(--white);
+    border-radius: 20px;
+}
+.order-btn{
+    border: 1px solid var(--white);
+    width: 140px;
+    height: 40px;
+    background-color: var(--red);
+    color: var(--white);
+    border-radius: 20px;
+}
+ 
+/* nav bar ended */
+
+/* slider img start */
+.slider-image{
+   width:100% ;
+}
+
+.our-brands > h2 {
+    font-family: apercu;
+    font-size: 4.2rem;
+    text-align: center;
+    font-weight: 100;
+}
+.our-brands {
+    margin: 40px 0px;
+}
+.futurak {
+    font-family: futurak;
+    font-size: 5.2rem;
+}
+.our-brands > p {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 10px 0px;
+}
+.brand-image{
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 5px;
+    width: 250px;
+    height: 140px;
+}
+.children{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+.brands-order-btn{
+    background-color: transparent;
+    border: 1px solid var(--white);
+    color: var(--white);
+    padding: 12px 75px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.sub-brands{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px 0px;
+}
+h1{
+    text-align: center;
+    font-family: futurak;
+    font-size: 52px;
+    margin-top: 80px 0;
+
+}
+h2{
+    text-align: center;
+    font-family: butler;
+    font-size: 48px;
+    margin: 5px 0;
+}
+p{
+    text-align: center;
+    font-family: apercu;
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+.sub-brands-2{
+    border: 0 solid --dark-grey;
+    display: flex;
+    justify-content: space-around;
+    margin: 4% 0;
+}
+
+.children-text > h2{
+    text-align: center;
+    font-size: 3.2rem;
+    
+}
+.children-text >h3{
+    color: var(--red);
+    margin: 10px 0;
+    font-size: 1.6rem;
+    font-family: apercu;
+}
+.children-text > p{
+    font-size: 1.6rem;
+    margin: 10px 0;
+}
+.children-image{
+    width: 456px;
+    height: 248px;
+    margin: 20px;
+}
+.futurak-2{
+    font-family: futurak;
+    font-size: 3.2rem;
+    font-weight: 100;
+}
+.get-direction-btn{
+    margin: 50px;
+    border: 1px solid var(--white);
+    border-radius: 30px;
+    background-color: transparent;
+    color: var(--white);
+    width: 174px;
+    height: 50px;
+    font-size: 1.4rem;
+}
+.our-brands > h2 {
+    font-family: apercu;
+    font-size: 4.2rem;
+    text-align: center;
+    font-weight: 100;
+}
+.our-brands {
+    margin: 40px 0px;
+}
+.futurak {
+    font-family: futurak;
+    font-size: 5.2rem;
+}
+.our-brands > p {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 10px 0px;
+}
+.brand-image{
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 5px;
+    width: 250px;
+    height: 140px;
+}
+.children{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.brands-order-btn{
+    background-color: transparent;
+    border: 1px solid var(--white);
+    color: var(--white);
+    padding: 12px 75px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* sub brand-1 start */
+
+.sub-brands{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px 0px;
+}
+h1{
+    text-align: center;
+    font-family: futurak;
+    font-size: 52px;
+    margin-top: 140px;
+
+}
+h2{
+    text-align: center;
+    font-family: butler;
+    font-size: 48px;
+    margin: 5px 0;
+}
+p{
+    text-align: center;
+    font-family: apercu;
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+/* sub brand-1 ended */
+
+
+/* sub brand-3 started */
+.sub-brands-3{
+    display: flex;
+    justify-content: space-around;
+    flex-flow: wrap row-reverse;
+    margin: 4% 0;
+}
+
+.children-text-3 > h2{
+    text-align: center;
+    font-size: 3.2rem;
+    
+}
+.children-text-3 >h3{
+    color: var(--red);
+    margin: 10px 0;
+    font-size: 1.6rem;
+    font-family: apercu;
+}
+.children-text-3 > p{
+    font-size: 1.6rem;
+    margin: 10px 0;
+}
+.children-image-3{
+    width: 456px;
+    height: 248px;
+    margin: 20px;
+}
+.futurak-2{
+    font-family: futurak;
+    font-size: 3.2rem;
+    font-weight: 100;
+}
+.get-direction-btn{
+    margin: 50px;
+    border: 1px solid var(--white);
+    border-radius: 30px;
+    background-color: transparent;
+    color: var(--white);
+    width: 174px;
+    height: 50px;
+    font-size: 1.4rem;
+}
+
+/* sub brand-3 ended */
+.sub-brands-4{
+    border: 0 solid --dark-grey;
+    display: flex;
+    justify-content: space-around;
+    flex-flow: wrap;
+    margin: 30px 0;
+}
+
+.children-text-4 > h2{
+    text-align: center;
+    font-size: 3.2rem;
+    
+}
+.children-text-4 >h3{
+    color: var(--red);
+    margin: 10px 0;
+    font-size: 1.6rem;
+    font-family: apercu;
+}
+.children-text-4 > p{
+    font-size: 1.6rem;
+    margin: 10px 0;
+}
+.children-image-4{
+    width: 456px;
+    height: 248px;
+    margin: 20px;
+}
+.futurak-2{
+    font-family: futurak;
+    font-size: 3.2rem;
+    font-weight: 100;
+}
+.get-direction-btn{
+    margin: 50px;
+    border: 1px solid var(--white);
+    border-radius: 30px;
+    background-color: transparent;
+    color: var(--white);
+    width: 174px;
+    height: 50px;
+    font-size: 1.4rem;
+}
+
+/* franchies section started */
+.frenchies-section{
+    background-color: var(--dark-grey);
+    border: 0px;
+    margin: 0px 70px 100px 70px;
+}
+.content > h2{
+    font-family: butler;
+    font-size: 4.8rem;
+    text-align: center;
+    margin-top: 100px;
+    padding: 30px 0px 0px 0px;
+}
+.card > h5 {
+    font-family: apercu;
+    color: var(--red);
+    margin: 20px 1px 0px 0px ;
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+
+
+    
+}
+.card > h3{
+    font-size: 2.4rem;
+    font-family: apercu;
+    margin: 0px 0px 8px;
+    padding: 10px;
+}
+.card >p{
+    font-size: 2.4rem;
+    font-family: apercu;
+    margin: 10px;
+    padding: 10px;
+    color: var(--white);
+
+}
+ .card-img{
+    width: 295.5px;
+    height: 320px;
+    margin: 10px 0px;
+ }
+.frenchies-card{
+    display: flex;
+    flex-flow: wrap row;
+    justify-content: center;
+    margin: 60px 90px ;
+    gap: 25px;
+}
+.card{
+    margin: 10px 0px;
+    text-align: center;
+}
+.futurak-french{
+    font-size: 2.4rem;
+    font-family: futurak;
+    font-weight: 80;
+
+}
+/* frenchies section ended */
+
+/* frenchies section 2 started */
+
+.content-2 > h2{
+    text-align: center;
+    font-family: butler;
+    font-size: 4.8rem;
+    margin: 20px 20px 8px 0px;
+    padding: 65px 0px 20px 0px;
+}
+.frenchies-section-2{
+    background-color: var(--dark-grey);
+    margin: 20px 0px 40px;
+    padding: 10px 0px 40px;
+}
+
+.frenchies-card-2-body{
+    display: flex;
+    flex-flow: wrap row;
+    gap: 30px;
+}
+
+.frenchies-section-2-img{
+    width: 630px;
+    height: 370px;
+}
+
+.frenchies-2-card-text{
+    margin: 20px 0px 0px 0px;
+
+}
+
+.frenchies-2-card-text > h5{
+    font-family: apercu;
+    color: var(--red);
+    margin: 20px 1px 0px 0px ;
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+}
+
+.card > h3{
+   font-size: 2.4rem;
+    font-family: apercu;
+}
+
+.card > p{
+     font-size: 1.4rem;
+    font-family: apercu;
+    margin: 5px;
+    color: var(--white);
+    margin: left;
+}
+.card > img{
+    width: 400px;
+    height: 300px;
+
+}
+/* frenchies  section 2 ended */
+
+/* white boxes section started */
+.white-boxes{
+    display: flex;
+    gap: 20px;
+    flex-flow: wrap row;
+    justify-content: center;
+}
+
+.boxes-section > h2{
+    font-size: 4.8rem;
+    font-family: butler;
+
+}
+ .boxes{
+    background-color:var(--white);
+    color: var(--black);
+    border: 1px solid var(--black);
+    padding: 20px;
+    width: 330px;
+    height: 230px;
+    text-align: center;
+    margin: 30px 0px 0px 0px;
+    border-radius: 10px 0px 8px;
+ }
+
+ .boxes > h5{
+    color: var(--red);
+    font-size: 1rem;
+    letter-spacing: 5px;
+    margin: 8px;
+
+ }
+ .futurak-3{
+    font-size: 5.2rem;
+    font-family: futurak;
+    font-weight: 85;
+ }
+
+ .inter{
+    font-family: inter;
+    font-size: 2.4rem;
+
+ }
+
+ .boxes > h4{
+    font-size: 2.1rem;
+    font: futurak;
+
+ }
+
+ .content-3 > h2{
+    font-family: butler;
+    font-size: 4.8rem;
+    margin: 20px;
+    padding: 60px 0px 10px;
+ }
+
+ /* white boxes section ended */
+
+ /* Socail feed section started */
+ .social-feed > h3{
+    font-size: 3.2rem;
+    font-family: butler;
+    text-align: center;
+    margin: 120px 0 100px;
+ }
+ /* socail feed section ended */
+
+
+ /* footer started */
+
+footer{
+    margin:20px 0px;
+    height: 290px;
+    background-color: var(--dark-grey);
+    font-size: 1.4rem;
+    margin: 10px 0px;
+    word-spacing: 1px;
+    line-height: 1.8
+
+}
+
+.footer-scale{
+    background-color: var(--dark-grey);
+    display: flex;
+    justify-content:space-around;
+    align-items:center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 5px 0px;
+    line-height: 1.8
+    
+}
+.footer-scale > h3 {
+    font-size: 1.9rem;
+}
+.ft-image{
+    width: 140px;
+}
+.follow-us > a {
+    width:50px;
+}
+
+.site-links > a {
+        color: var(--white);
+}
+.phn-no{
+    color: var(--white);
+}
+
+.social-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+.btn {
+  background-color: red;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 14px;
+  border: none;
+  border-radius: 100%;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+}
+.store-image{
+    line-height: 1.8 ;
+    margin: 20px 5px 0px 0px ;
+}
+/* footer ends */
+
+
+
+
+
+
+
+
+
+/* PUBLICATION PAGE */
+.brand-frn > h2 {
+    font-family: apercu;
+    font-size: 4.2rem;
+    text-align: center;
+    font-weight: 130;
+    text-align: center;
+}
+    
+.brand-frn > p {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 10px 0px;
+}
+.brand-frn{
+     margin: 10px 0px ;
+     justify-content: center;
+     
+}
+
+/* publication page ended */
+
+/* form page started */
+.form-content > h2{
+    font-size: 4rem;
+    font-family: butler;
+    margin: 50px 0px 0px 0px;
+
+}
+body{
+    background-color: var(--black);
+    color: var(--white);
+
+}
+
+.form-boxe{
+    display: flex;
+    flex-flow: wrap row;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0px 0px 0px;
+}
+.boxe{
+    width: 480px;
+    height: 50px;
+    border-radius: 10px;
+    margin: 5px 0px 0px 0px;
+}
+.boxee{
+    margin: 20px 0px 0px 0px ;
+}
+.box{
+    font-size: 1.6rem;
+    margin: 0px 0px 0px 5px;
+
+}
+.input-btn{
+    margin: 10px 0px 0px 190px;
+    width: 130px;
+    height: 45px;
+    background-color: yellow;
+    color: var(--black);
+    border-radius: 15px;
+}
+
