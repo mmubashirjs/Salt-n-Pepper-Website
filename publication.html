@@ -1,47 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>publications</title>
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
-    <main>  
-    <section class="books">
-        <div class="book-1">
-          <img src="https://images-beta.tossdown.com/site/22fa9f8e-64ff-4eb4-ac4c-19a378cf20af.webp" alt="book-1" class="book-11">
-        </div>
-        <div class="book-2" > 
-          <img src="https://images-beta.tossdown.com/site/216c6184-1ad5-43bd-88c3-62c42dea8486.webp" alt="book-2" class="book-22">
-        </div>
-        
-    </section>
-      <section class="pub-con">
-        <h2><span class="butler">Available at following branches</span></h2><br>
-        
-           <h3>Salt’n Pepper Restaurant – Mall Road</h3></span></h3><br>
-        <p>26, Mall Road, Lahore, Pakistan04237244009</p> <br>
-        <h3>Salt’n Pepper Restaurant – Liberty Market</h3>
-        <p>48 – Commercial Zone, Liberty Market, Lahore, Pakistan <br>
-          04235752893</p>
-          <h3>Salt’n Pepper Village – Lahore</h3><br>
-          <br>
-           <p>103-B II, MM Alam Road, Lahore, Pakistan <br>
+   <!-- nav bar started -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="https://images-beta.tossdown.com/site/65b73fb7-2706-4440-87b9-9555fcd0ba80.webp" alt="logo"
+                    class="logo-image">
+            </div>
+            <div class="nav-items">
+                <a class="single-nav" href="#">Home</a>
+                <a class="single-nav" href="#">About us</a>
+                <a class="single-nav" href="./publication.html">Publication</a>
+                <a href="./franchise.html"><button class="franchise-btn">Get a Franchise</button></a>
+                <button class="order-btn">Order Online</button>
+            </div>
+        </nav>
+    </header>
+    <!-- nav bar ended -->
 
-                      04235750735</p>
-                      <h3>Salt’ n Pepper – Islamabad</h3><br>
-                      <br>
-                      <p>Plot# 55, Shabbir Plaza, Blue Area, F-6, Islamabad </p><br>
+<main class="pub-main">
 
-                            <p>0512604904-6 </p>
+  <!-- Books Section -->
+  <section class="books">
 
+    <div class="book-card">
+      <img src="https://images-beta.tossdown.com/site/22fa9f8e-64ff-4eb4-ac4c-19a378cf20af.webp" alt="book-1">
+    </div>
 
-                            <h3>Salt’n Pepper – Faisalabad</h3><br>
+    <div class="book-card">
+      <img src="https://images-beta.tossdown.com/site/216c6184-1ad5-43bd-88c3-62c42dea8486.webp" alt="book-2">
+    </div>
 
-                            <p>14-Kohinoor City, Faisalabad</p> 
-                              <p> 0418711404</p>
-      </section>
-    </main>
+  </section>
+
+  <!-- Branch Info -->
+  <section class="pub-con">
+
+    <h2 class="pub-title">Available at Following Branches</h2>
+
+    <div class="branch">
+      <h3>Salt’n Pepper Restaurant – Mall Road</h3>
+      <p>26 Mall Road, Lahore, Pakistan</p>
+      <p>042-37244009</p>
+    </div>
+
+    <div class="branch">
+      <h3>Salt’n Pepper – Liberty Market</h3>
+      <p>48 Commercial Zone, Liberty Market, Lahore</p>
+      <p>042-35752893</p>
+    </div>
+
+    <div class="branch">
+      <h3>Salt’n Pepper Village – Lahore</h3>
+      <p>103-B II, MM Alam Road, Lahore</p>
+      <p>042-35750735</p>
+    </div>
+
+    <div class="branch">
+      <h3>Salt’n Pepper – Islamabad</h3>
+      <p>Plot 55, Shabbir Plaza, Blue Area, F-6</p>
+      <p>051-2604904-6</p>
+    </div>
+
+    <div class="branch">
+      <h3>Salt’n Pepper – Faisalabad</h3>
+      <p>14 Kohinoor City, Faisalabad</p>
+      <p>041-8711404</p>
+    </div>
+
+  </section>
+
+  <section class="footer">
+    <footer>
+  <section class="footer-scale">
+
+    <!-- Brand Section -->
+    <div class="footer-brand">
+      <img src="https://images-beta.tossdown.com/site/65b73fb7-2706-4440-87b9-9555fcd0ba80.webp" class="ft-image" alt="logo">
+
+      <p>
+        The Salt’n Pepper Restaurants are an example of gracious dining, outstanding service, and classic cuisine.
+        A place where unforgettable memories are made.
+      </p>
+
+      <p class="terms">
+        Terms & Conditions | Privacy Policy
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="site-links">
+      <h3>Site Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="publiction.html">Publications</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-us">
+      <h3>Contact Us</h3>
+
+      <address>
+        Foodconsults (Pvt) Ltd<br>
+        23-Usman Block, New Garden Town, Lahore
+      </address>
+
+      <p>
+        <a class="phn-no" href="tel:+924235850931">+92 42 358 509 31</a><br>
+        <a class="phn-no" href="tel:+924235850930">+92 42 358 509 30</a>
+      </p>
+
+      <p>Email: snpfood@brain.net.pk</p>
+    </div>
+
+    <!-- Social -->
+    <div class="follow-us">
+      <h3>Follow Us</h3>
+
+      <div class="social-buttons">
+        <a href="#" class="btn fb"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="btn insta"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="btn tw"><i class="fab fa-twitter"></i></a>
+      </div>
+
+      <div class="stores">
+        <img src="https://static.tossdown.com/images/15a204d9-9623-4aea-8c7a-a4419417ee7e.webp">
+        <img src="https://static.tossdown.com/images/c5c0daad-373c-4dd5-a8e8-6dcbbd142963.webp">
+      </div>
+    </div>
+
+  </section>
+</footer>
+  </section>
+</main>
+
 </body>
 </html>
